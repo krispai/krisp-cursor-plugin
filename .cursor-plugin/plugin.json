@@ -1,0 +1,13 @@
+{
+  "name": "krisp",
+  "displayName": "Krisp",
+  "version": "1.0.0",
+  "description": "Search meeting notes, transcripts and action items, and subscribe agent routines to meeting events.",
+  "author": {
+    "name": "Krisp"
+  },
+  "homepage": "https://krisp.ai",
+  "repository": "https://github.com/krispai/krisp-cursor-plugin",
+  "keywords": ["krisp", "meetings", "meeting-notes", "transcripts", "action-items", "webhooks", "mcp"],
+  "logo": "assets/logo.svg"
+}
